@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DENT PRO - Kayıtlar</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div id="kayitlar-sayfasi">
+        <header>
+          <div class="logo-container">
+            <img src="DentPro.png" alt="DENT PRO LOGO" class="header-logo" />
+            <h1>KAYITLI FORMLAR</h1>
+          </div>
+        </header>
+
+        <main>
+          <div class="arama-ve-filtre">
+            <div class="arama-alani">
+              <div class="search-box">
+                <input
+                  type="text"
+                  id="plaka-arama"
+                  placeholder="Plaka numarası ile ara..."
+                />
+                <button id="arama-btn" class="btn btn-search">🔍 Ara</button>
+              </div>
+              <button id="temizle-btn" class="btn btn-clear">
+                🔄 Tümünü Göster
+              </button>
+            </div>
+
+            <div class="kayit-istatistik">
+              <span id="toplam-kayit">0 kayıt</span>
+              <span id="filtreli-kayit" class="filtre-bilgi"></span>
+            </div>
+          </div>
+
+          <div id="kayitlar-listesi" class="kayitlar-grid">
+            <div class="bos-liste">
+              <p>📝 Henüz kaydedilmiş form bulunmamaktadır</p>
+            </div>
+          </div>
+
+          <div class="action-buttons">
+            <button id="ana-sayfa-btn" class="btn btn-primary">
+              🏠 Ana Sayfaya Dön
+            </button>
+          </div>
+        </main>
+
+        <footer class="contact-info">
+          <div class="contact-column">
+            <div class="contact-item">
+              <span class="contact-icon">İletişim:</span>
+              <span>0555 812 32 24</span>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">İletişim:</span>
+              <span>536 612 1124</span>
+            </div>
+          </div>
+          <div class="contact-column">
+            <div class="contact-item">
+              <span class="contact-icon">Mail:</span>
+              <span>dentpromaslak@gmail.com</span>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">İnstagram:</span>
+              <span>@dentproo</span>
+            </div>
+          </div>
+          <div class="contact-column">
+            <div class="contact-item">
+              <span class="contact-icon">📍</span>
+              <span
+                >Maslak Mahallesi AOS 2.Kısım 12.sk No:435/436
+                Sarıyer/İstanbul</span
+              >
+            </div>
+          </div>
+        </footer>
+      </div>
+    </div>
+
+    <div id="image-modal" class="image-modal">
+      <span class="image-modal-close">&times;</span>
+      <div class="image-modal-content">
+        <img id="zoomed-image" src="" alt="Büyütülmüş Görsel" />
+      </div>
+    </div>
+
+    <div id="format-modal" class="modal">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <h3>Gönderim Formatını Seçin</h3>
+        <div class="format-options">
+          <button id="pdf-gonder-btn" class="btn btn-secondary">
+            📄 PDF Olarak Gönder
+          </button>
+          <button id="png-gonder-btn" class="btn btn-secondary">
+            🖼️ PNG Olarak Gönder
+          </button>
+          <button id="metin-gonder-btn" class="btn btn-primary">
+            📝 Metin Olarak Gönder
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="kayitlar.js"></script>
+  </body>
+</html>

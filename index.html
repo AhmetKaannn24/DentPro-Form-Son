@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DENT PRO - İş Takip Formu</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div id="print-area">
+        <header>
+          <div class="logo-container">
+            <img src="DentPro.png" alt="DENT PRO LOGO" class="header-logo" />
+            <h1>DENT PRO OTO SERVİS</h1>
+          </div>
+        </header>
+
+        <main>
+          <div id="Form1" class="tab-content active">
+            <div class="form-header">
+              <h2>İŞ TAKİP FORMU</h2>
+              <div class="form-number">FORM NO: <span id="form-no"></span></div>
+            </div>
+
+            <form id="is-takip-formu">
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="girisTarihi">SERVİSE GİRİŞ TARİHİ:</label>
+                  <input type="date" id="girisTarihi" />
+                </div>
+                <div class="form-group">
+                  <label for="aracMarka">ARAÇ MARKA:</label>
+                  <input type="text" id="aracMarka" />
+                </div>
+                <div class="form-group">
+                  <label for="aracModel">ARAÇ MODEL:</label>
+                  <input type="text" id="aracModel" />
+                </div>
+                <div class="form-group">
+                  <label for="aracKm">ARAÇ KM:</label>
+                  <input type="text" id="aracKm" />
+                </div>
+                <div class="form-group">
+                  <label for="aracPlaka">ARAÇ PLAKA:</label>
+                  <input type="text" id="aracPlaka" class="plaka-input" />
+                </div>
+                <div class="form-group">
+                  <label for="musteriAd">MÜŞTERİ AD/SOYAD:</label>
+                  <input type="text" id="musteriAd" />
+                </div>
+                <div class="form-group">
+                  <label for="musteriIletisim">MÜŞTERİ İLETİŞİM:</label>
+                  <input type="text" id="musteriIletisim" />
+                </div>
+              </div>
+
+              <div class="islemler-section">
+                <h3>YAPILAN İŞLEMLER</h3>
+                <div id="islem-listesi"></div>
+
+                <div class="button-row">
+                  <button type="button" id="islem-ekle-btn" class="ekle-btn">
+                    ➕ İşlem Ekle
+                  </button>
+                  <div class="foto-yukle-container">
+                    <input
+                      type="file"
+                      id="foto-yukle"
+                      accept="image/*"
+                      multiple
+                    />
+                    <label for="foto-yukle" class="foto-yukle-label"
+                      >📷 Fotoğraf Ekle</label
+                    >
+                  </div>
+                </div>
+
+                <div id="foto-onizleme-alani" class="foto-grid"></div>
+
+                <div class="not-alani">
+                  <label for="form-not">GENEL NOTLAR:</label>
+                  <textarea
+                    id="form-not"
+                    placeholder="Form ile ilgili genel notlarınızı buraya yazabilirsiniz..."
+                    rows="3"
+                  ></textarea>
+                </div>
+              </div>
+
+              <div class="toplam-bolumu">
+                <div class="toplam-item genel-toplam-buyuk">
+                  <span>TOPLAM:</span>
+                  <span id="toplam-fiyat">0.00</span> TL
+                </div>
+                <div class="toplam-item genel-toplam-kucuk">
+                  <span>TOPLAM (KDV DAHİL):</span>
+                  <span id="kdv-dahil-toplam">0.00</span> TL
+                </div>
+              </div>
+
+              <div class="form-buttons no-print">
+                <button type="button" id="kaydet-btn" class="btn btn-primary">
+                  💾 Formu Kaydet
+                </button>
+                <button
+                  type="button"
+                  id="pdf-indir-btn"
+                  class="btn btn-secondary"
+                >
+                  📄 PDF İndir
+                </button>
+                <button
+                  type="button"
+                  id="png-indir-btn"
+                  class="btn btn-secondary"
+                >
+                  🖼️ PNG İndir
+                </button>
+                <button
+                  type="button"
+                  id="whatsapp-gonder-btn"
+                  class="btn btn-success"
+                >
+                  💬 WhatsApp'a Gönder
+                </button>
+                <button
+                  type="button"
+                  id="gmail-gonder-btn"
+                  class="btn btn-danger"
+                >
+                  📧 Gmail ile Gönder
+                </button>
+                <button type="button" id="kayitlar-btn" class="btn btn-info">
+                  📋 Kayıtları Görüntüle
+                </button>
+              </div>
+            </form>
+          </div>
+        </main>
+
+        <footer class="contact-info">
+          <div class="contact-column">
+            <div class="contact-item">
+              <span class="contact-icon">İletişim:</span>
+              <span>0555 812 32 24</span>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">İletişim:</span>
+              <span>536 612 1124</span>
+            </div>
+          </div>
+          <div class="contact-column">
+            <div class="contact-item">
+              <span class="contact-icon">Mail:</span>
+              <span>dentpromaslak@gmail.com</span>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">İnstagram:</span>
+              <span>@dentproo</span>
+            </div>
+          </div>
+          <div class="contact-column">
+            <div class="contact-item">
+              <span class="contact-icon">📍</span>
+              <span
+                >Maslak Mahallesi AOS 2.Kısım 12.sk No:435/436
+                Sarıyer/İstanbul</span
+              >
+            </div>
+          </div>
+        </footer>
+      </div>
+    </div>
+
+    <div id="format-modal" class="modal">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <h3>Gönderim Formatını Seçin</h3>
+        <div class="format-options">
+          <button id="pdf-gonder-btn" class="btn btn-secondary">
+            📄 PDF Olarak Gönder
+          </button>
+          <button id="png-gonder-btn" class="btn btn-secondary">
+            🖼️ PNG Olarak Gönder
+          </button>
+          <button id="metin-gonder-btn" class="btn btn-primary">
+            📝 Metin Olarak Gönder
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
